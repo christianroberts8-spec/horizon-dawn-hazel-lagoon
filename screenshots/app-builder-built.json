@@ -1,0 +1,40 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "WebHistory Atlas",
+      "hasCanvas": true,
+      "bodyTextLen": 366,
+      "bodyTextHash": "1c4f84bd4b7c901b28dc47c148056621604fb0d802704688cbb37e563774e754",
+      "bodyTextPrefix": "WebHistory Atlas WebHistory Atlas 4000 BC – 2026 Language Englis",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "WebHistory Atlas",
+      "hasCanvas": true,
+      "bodyTextLen": 254,
+      "bodyTextHash": "6e9f63ecc7819293178c10d89fe4b2d9960c290b55da4834d74c7724e0401023",
+      "bodyTextPrefix": "WebHistory Atlas WebHistory Atlas Language English 日本語 中文 Year M",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": true,
+  "baselineReasons": [
+    "mobile: body text replaced (similar length, page start changed)"
+  ]
+}

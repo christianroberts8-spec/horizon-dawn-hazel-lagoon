@@ -1,0 +1,36 @@
+{
+  "url": "http://127.0.0.1:8080/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "WebHistory Atlas",
+      "hasCanvas": true,
+      "bodyTextLen": 366,
+      "bodyTextHash": "1c4f84bd4b7c901b28dc47c148056621604fb0d802704688cbb37e563774e754",
+      "bodyTextPrefix": "WebHistory Atlas WebHistory Atlas 4000 BC – 2026 Language Englis",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "WebHistory Atlas",
+      "hasCanvas": true,
+      "bodyTextLen": 271,
+      "bodyTextHash": "b7508f47b1506ae0ff2f356a4efe7ad32d11c2919b01d90b13a59db0282291a7",
+      "bodyTextPrefix": "WebHistory Atlas Drawing borders… WebHistory Atlas Language Engl",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-preview-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-preview.json"
+}
